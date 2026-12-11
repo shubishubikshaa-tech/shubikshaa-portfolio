@@ -1,542 +1,142 @@
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+\<!DOCTYPE html>
+
+\<html lang="en">
+\<head>
+\<meta charset="UTF-8">
+\<meta name="viewport" content="width=device-width, initial-scale=1.0">
+\<title>Shubikshaa Chinnadurai | Portfolio\</title>
+
+\<link href="[https://fonts.googleapis.com/css2?family=DM+Sans\:wght@400;500;600;700&family=Playfair+Display\:wght@400;500;600;700&display=swap](https://fonts.googleapis.com/css2?family=DM+Sans\:wght@400;500;600;700\&family=Playfair+Display\:wght@400;500;600;700\&display=swap)" rel="stylesheet">
+
+\<style> \:root {     --cream: #FAF7F0;     --beige: #EDE3D5;     --sage: #DCE5D5;     --pale-sage: #EAF0E5;     --mocha: #604B3F;     --brown: #887365;     --white: #FFFEFA; }  \* {     margin: 0;     padding: 0;     box-sizing: border-box;     scroll-behavior: smooth; }  body {     background: var(--cream);     color: var(--mocha);     font-family: 'DM Sans', sans-serif;     line-height: 1.7; }  h1, h2, h3 {     font-family: 'Playfair Display', serif;     font-weight: 500; }  nav {     display: flex;     justify-content: space-between;     align-items: center;     padding: 20px 8%;     background: rgba(250,247,240,0.95);     position: sticky;     top: 0;     z-index: 10; }  .logo {     font-family: 'Playfair Display', serif;     font-size: 25px;     font-weight: bold; }  nav a {     text-decoration: none;     color: var(--mocha);     margin-left: 22px;     font-size: 14px; }  nav a\:hover {     color: #91A487; }  section {     padding: 85px 10%;     scroll-margin-top: 70px; }  .hero {     min-height: 85vh;     display: flex;     align-items: center;     background:     linear-gradient(rgba(250,247,240,0.78),rgba(250,247,240,0.85)),     url('background.jpg') center/cover no-repeat; }  .hero-content {     max-width: 700px; }  .hero h1 {     font-size: clamp(42px, 7vw, 70px);     line-height: 1.15;     margin: 15px 0; }  .hero p {     max-width: 580px;     font-size: 17px;     color: var(--brown); }  .small-title {     color: #89977F;     letter-spacing: 3px;     text-transform: uppercase;     font-size: 12px;     font-weight: 700; }  .btn {     display: inline-block;     margin-top: 25px;     padding: 12px 27px;     background: var(--sage);     color: var(--mocha);     text-decoration: none;     border-radius: 30px;     font-weight: 600;     transition: 0.3s; }  .btn\:hover {     background: #C9D7C1;     transform: translateY(-2px); }  .section-title {     font-size: 39px;     margin-bottom: 20px; }  .about {     background: var(--beige); }  .about-content {     max-width: 850px; }  .about p {     margin-top: 15px;     color: var(--brown); }  .skills {     background: var(--cream); }  .skill-grid, .card-grid {     display: grid;     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));     gap: 22px;     margin-top: 30px; }  .card {     padding: 27px;     background: var(--white);     border: 1px solid #E9E2D8;     border-radius: 17px;     box-shadow: 0 8px 25px rgba(96,75,63,0.04); }  .card h3 {     font-size: 21px;     margin-bottom: 10px; }  .card p, .card li {     color: var(--brown);     font-size: 14px; }  .card ul {     padding-left: 18px; }  .experience {     background: var(--pale-sage); }  .projects {     background: var(--beige); }  .education {     background: var(--cream); }  .contact {     background: var(--pale-sage);     text-align: center; }  .contact p {     margin: 10px 0; }  footer {     padding: 25px;     text-align: center;     background: var(--cream);     color: var(--brown);     font-size: 13px; }  @media(max-width: 700px) {     nav {         flex-direction: column;         gap: 12px;     }      nav a {         margin: 0 7px;         font-size: 12px;     }      section {         padding: 65px 7%;     }      .hero {         min-height: 75vh;     }      .section-title {         font-size: 32px;     } } \</style>
+
+\</head>
+
+\<body>
+
+\<nav>     \<div class="logo">Shubikshaa\</div>     \<div>         \<a href="#home">Home\</a>         \<a href="#about">About\</a>         \<a href="#skills">Skills\</a>         \<a href="#experience">Experience\</a>         \<a href="#projects">Projects\</a>         \<a href="#contact">Contact\</a>     \</div> \</nav>
+
+\<section class="hero" id="Home">     \<div class="hero-content">         \<div class="small-title">Welcome to my portfolio\</div>         \<h1>Hello, I'm\<br>Shubikshaa Chinnadurai.\</h1>         \<p>             M.Sc. Information Technology Graduate with experience             in process operations, documentation, quality validation             and technical support.         \</p>         \<a href="#about" class="btn">Explore My Portfolio\</a>     \</div> \</section>
+
+\<section class="About" id="About">
+&#x20;   \<div class="about-content">
+&#x20;       \<div class="small-title">Get to know me\</div>
+&#x20;       \<h2 class="section-title">About Me\</h2>
+&#x20;       \<p>
+&#x20;           I am an M.Sc. Information Technology graduate from
+&#x20;           Bishop Heber College, Tiruchirappalli.
+&#x20;           I have experience in process operations, US healthcare
+&#x20;           documentation and website-related technical support.
+&#x20;       \</p>
+&#x20;       \<p>
+&#x20;           I enjoy learning new technologies, improving my skills
+&#x20;           and working in structured, quality-focused environments.
+&#x20;           I am interested in opportunities where I can contribute
+&#x20;           my knowledge and continue growing professionally.
+&#x20;       \</p>
+&#x20;   \</div>
+\</section>
+
+\<section class="skills" id="skills">
+&#x20;   \<div class="small-title">What I can do\</div>
+&#x20;   \<h2 class="section-title">My Skills\</h2>
 
-<title>Shubikshaa | Personal Portfolio</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-
-<style>
-
-/* GENERAL */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-:root {
-    --cream: #F8F3EA;
-    --beige: #E9DDCC;
-    --ivory: #FFFDF8;
-    --mocha: #604536;
-    --brown: #80634F;
-    --espresso: #49372E;
-    --sage: #879477;
-    --sage-light: #E5E9DD;
-}
-
-body {
-    font-family: 'DM Sans', sans-serif;
-    background: var(--cream);
-    color: var(--espresso);
-    line-height: 1.8;
-}
-
-/* NAVIGATION */
-
-header {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: rgba(248,243,234,0.95);
-    backdrop-filter: blur(12px);
-    padding: 18px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid var(--beige);
-}
-
-.logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 25px;
-    color: var(--mocha);
-}
-
-nav a {
-    color: var(--mocha);
-    text-decoration: none;
-    margin-left: 18px;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: var(--sage);
-}
-
-/* HERO SECTION */
-
-.hero {
-    min-height: 85vh;
-    padding: 100px 10%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    background:
-    linear-gradient(rgba(248,243,234,0.86),
-    rgba(248,243,234,0.92)),
-    url('background.jpg') center/cover no-repeat;
-}
-
-.hero-label {
-    color: var(--sage);
-    letter-spacing: 4px;
-    font-size: 13px;
-    font-weight: 700;
-}
-
-.hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(38px, 7vw, 68px);
-    line-height: 1.2;
-    margin: 20px 0;
-    color: var(--mocha);
-}
-
-.hero h1 span {
-    color: var(--sage);
-}
-
-.hero h3 {
-    font-size: 21px;
-    font-weight: 500;
-}
-
-.hero p {
-    max-width: 620px;
-    margin: 20px 0;
-    color: #756456;
-}
-
-.btn {
-    display: inline-block;
-    width: fit-content;
-    background: var(--mocha);
-    color: white;
-    padding: 12px 26px;
-    border-radius: 30px;
-    text-decoration: none;
-    margin-top: 15px;
-    transition: 0.3s;
-}
-
-.btn:hover {
-    background: var(--sage);
-    transform: translateY(-3px);
-}
-
-/* COMMON SECTIONS */
-
-section {
-    padding: 85px 10%;
-}
-
-.section-label {
-    color: var(--sage);
-    letter-spacing: 3px;
-    font-size: 12px;
-    font-weight: bold;
-}
-
-section h2 {
-    font-family: 'Playfair Display', serif;
-    color: var(--mocha);
-    font-size: 36px;
-    margin: 10px 0 30px;
-}
-
-.section-description {
-    max-width: 750px;
-    color: #756456;
-}
-
-/* ABOUT */
-
-.about {
-    background: var(--ivory);
-}
-
-.card {
-    background: var(--ivory);
-    border: 1px solid var(--beige);
-    border-radius: 18px;
-    padding: 28px;
-    margin: 18px 0;
-    box-shadow: 0 8px 25px rgba(96,69,54,0.05);
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 28px rgba(96,69,54,0.10);
-}
-
-/* SKILLS */
-
-.skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 25px;
-}
-
-.skills span {
-    background: var(--sage-light);
-    color: #536448;
-    padding: 10px 19px;
-    border-radius: 30px;
-    font-size: 14px;
-}
-
-/* EXPERIENCE */
-
-.experience {
-    background: var(--ivory);
-}
-
-.job-title {
-    color: var(--sage);
-    font-weight: 700;
-    margin: 5px 0;
-}
-
-/* PROJECTS */
-
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
-    gap: 20px;
-}
-
-.project-card {
-    background: var(--ivory);
-    border: 1px solid var(--beige);
-    border-radius: 18px;
-    padding: 25px;
-    transition: 0.3s;
-}
-
-.project-card:hover {
-    transform: translateY(-5px);
-}
-
-.project-card h3 {
-    font-family: 'Playfair Display', serif;
-    color: var(--mocha);
-    margin-bottom: 12px;
-}
-
-/* EDUCATION */
-
-.education {
-    background: var(--ivory);
-}
-
-/* CONTACT */
-
-.contact {
-    text-align: center;
-    background: var(--beige);
-}
-
-.contact p {
-    margin: 10px auto;
-}
-
-/* FOOTER */
-
-footer {
-    background: var(--mocha);
-    color: var(--cream);
-    text-align: center;
-    padding: 25px;
-    font-size: 13px;
-}
-
-/* ANIMATION */
-
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.hero > * {
-    animation: fadeIn 1s ease forwards;
-}
-
-/* MOBILE RESPONSIVE */
-
-@media(max-width:700px) {
-
-    header {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    nav {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-    }
-
-    nav a {
-        margin: 0;
-        font-size: 12px;
-    }
-
-    .hero {
-        min-height: 75vh;
-        padding: 70px 7%;
-    }
-
-    section {
-        padding: 60px 7%;
-    }
-
-    section h2 {
-        font-size: 30px;
-    }
-
-}
-
-</style>
-</head>
-
-<body>
-
-<!-- NAVIGATION -->
-
-<header>
-
-<div class="logo">Shubikshaa</div>
-
-<nav>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#experience">Experience</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</nav>
-
-</header>
-
-<!-- HOME -->
-
-<section class="hero">
-
-<span class="hero-label">WELCOME TO MY PORTFOLIO</span>
-
-<h1>
-Hi, I'm <span>Shubikshaa Chinnadurai</span>
-</h1>
-
-<h3>M.Sc. Information Technology Graduate</h3>
-
-<p>
-A passionate learner interested in technology,
-process operations, documentation and technical support.
-I enjoy exploring new ideas, learning new tools
-and continuously developing my professional skills.
-</p>
-
-<a href="#about" class="btn">Explore My Portfolio</a>
-
-</section>
-
-<!-- ABOUT -->
-
-<section class="about" id="about">
-
-<span class="section-label">GET TO KNOW ME</span>
-
-<h2>About Me</h2>
-
-<div class="card">
-
-<p>
-I am an M.Sc. Information Technology graduate from
-Bishop Heber College, Tiruchirappalli, with a CGPA of 8.94.
-
-I have experience in process operations, US healthcare
-documentation, quality auditing and non-voice support.
-
-I am interested in exploring technology, improving my
-professional knowledge and building meaningful experiences
-through continuous learning.
-</p>
-
-</div>
-
-</section>
-
-<!-- SKILLS -->
-
-<section id="skills">
-
-<span class="section-label">WHAT I WORK WITH</span>
-
-<h2>My Skills</h2>
-
-<div class="skills">
-
-<span>Python</span>
-<span>HTML</span>
-<span>CSS</span>
-<span>MS Excel</span>
-<span>SAP</span>
-<span>Documentation</span>
-<span>Quality Analysis</span>
-<span>Process Operations</span>
-<span>Problem Solving</span>
-<span>Bootstrap</span>
-<span>Flask</span>
-
-</div>
-
-</section>
-
-<!-- EXPERIENCE -->
-
-<section class="experience" id="experience">
-
-<span class="section-label">MY PROFESSIONAL JOURNEY</span>
-
-<h2>Work Experience</h2>
-
-<div class="card">
-
-<h3>Movate Technologies</h3>
-
-<p class="job-title">Trainee – Chat Support | April 2026 – October 2026</p>
-
-<p>
-Worked on website-related support, troubleshooting,
-data recovery and replacement-related queries.
-
-Used tools including SAP, EDW, Dynamic and MS Excel.
-</p>
-
-</div>
-
-<div class="card">
-
-<h3>Capgemini</h3>
-
-<p class="job-title">Process Associate & Auditor</p>
-
-<p>
-Worked on US Healthcare Documentation, processing
-and validating insurance booklets using SOPs,
-templates and quality guidelines.
-
-Identified documentation errors and supported
-quality analysis.
-</p>
-
-</div>
-
-</section>
-
-<!-- PROJECTS -->
-
-<section id="projects">
-
-<span class="section-label">MY CREATIVE WORK</span>
-
-<h2>Academic Projects</h2>
-
-<div class="grid">
-
-<div class="project-card">
-
-<h3>Web Application for Organ Donation</h3>
-
-<p>
-Developed a web application to support organ donation
-processes using Bootstrap, Python and Flask.
-</p>
-
-</div>
-
-<div class="project-card">
-
-<h3>Technical Learning</h3>
-
-<p>
-Exploring web development, technology and
-practical IT skills through continuous learning.
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- EDUCATION -->
-
-<section class="education" id="education">
-
-<span class="section-label">MY ACADEMIC BACKGROUND</span>
-
-<h2>Education</h2>
-
-<div class="card">
-
-<h3>M.Sc. Information Technology</h3>
-
-<p>Bishop Heber College, Tiruchirappalli</p>
-
-<p>Completed: 2025 | CGPA: 8.94</p>
-
-</div>
-
-</section>
-
-<!-- CONTACT -->
-
-<section class="contact" id="contact">
-
-<span class="section-label">LET'S CONNECT</span>
-
-<h2>Thank You For Visiting!</h2>
-
-<p>
-I am always interested in learning, growing
-and exploring new professional opportunities.
-</p>
-
-<p>Let's connect and create something meaningful.</p>
-
-</section>
-
-<!-- FOOTER -->
-
-<footer>
-
-<p>© 2026 Shubikshaa Chinnadurai</p>
-
-<p>Designed with care | Cream • Mocha • Sage</p>
-
-</footer>
-
-</body>
-</html>
 ```
+<div class="skill-grid">
+    <div class="card">
+        <h3>Technical Skills</h3>
+        <p>HTML, CSS, Python, Bootstrap, Flask</p>
+    </div>
+
+    <div class="card">
+        <h3>Tools</h3>
+        <p>MS Excel, SAP, EDW and Dynamic</p>
+    </div>
+
+    <div class="card">
+        <h3>Professional Skills</h3>
+        <p>Documentation, Quality Validation, Process Operations and Troubleshooting</p>
+    </div>
+
+    <div class="card">
+        <h3>Core Strengths</h3>
+        <p>Attention to Detail, Adaptability, Teamwork and Learning</p>
+    </div>
+</div>
+```
+
+\</section>
+
+\<section class="experience" id="experience">
+&#x20;   \<div class="small-title">My professional journey\</div>
+&#x20;   \<h2 class="section-title">Work Experience\</h2>
+
+```
+<div class="card-grid">
+    <div class="card">
+        <h3>Movate Technologies</h3>
+        <p><strong>Trainee – Chat Support</strong></p>
+        <p>April 2026 – October 2026</p>
+        <ul>
+            <li>Handled website-related technical queries.</li>
+            <li>Assisted with troubleshooting and data recovery support.</li>
+            <li>Explained replacement procedures and policies.</li>
+            <li>Used SAP, EDW, Dynamic and MS Excel.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Capgemini</h3>
+        <p><strong>Process Associate & Auditor</strong></p>
+        <p>Contract-based experience</p>
+        <ul>
+            <li>Worked on a US Healthcare Documentation project.</li>
+            <li>Processed and validated insurance booklets.</li>
+            <li>Followed SOPs and quality guidelines.</li>
+            <li>Identified documentation errors and quality issues.</li>
+        </ul>
+    </div>
+</div>
+```
+
+\</section>
+
+\<section class="projects" id="projects">
+&#x20;   \<div class="small-title">My academic work\</div>
+&#x20;   \<h2 class="section-title">Projects\</h2>
+
+```
+<div class="card-grid">
+    <div class="card">
+        <h3>Web Application for Organ Donation</h3>
+        <p>
+            Developed an academic web application to support
+            organ donation information and registration.
+        </p>
+        <p><strong>Technologies:</strong> HTML, CSS, Bootstrap, Python Flask</p>
+    </div>
+</div>
+```
+
+\</section>
+
+\<section class="education" id="education">
+&#x20;   \<div class="small-title">My academic background\</div>
+&#x20;   \<h2 class="section-title">Education\</h2>
+
+```
+<div class="card">
+    <h3>M.Sc. Information Technology</h3>
+    <p>Bishop Heber College, Tiruchirappalli</p>
+    <p>Completed: 2025</p>
+    <p>CGPA: 8.94</p>
+</div>
+```
+
+\</section>
+
+\<section class="contact" id="contact">     \<div class="small-title">Let's connect\</div>     \<h2 class="section-title">Get In Touch\</h2>     \<p>Thank you for visiting my portfolio.\</p>     \<p>I am open to learning and exploring new career opportunities.\</p>     \<p>You can connect with me through LinkedIn.\</p> \</section>
+
+\<footer>     © 2026 Shubikshaa Chinnadurai | Designed with care \</footer>
+
+\</body> \</html>
